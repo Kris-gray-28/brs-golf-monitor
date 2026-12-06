@@ -11,10 +11,6 @@ EMAIL_PASSWORD = os.getenv("EMAIL_PASSWORD")
 print("Sender:", SENDER_EMAIL)
 print("Password loaded:", EMAIL_PASSWORD is not None)
 
-ALERT_RECIPIENTS = [
-    "kris_gray@hotmail.co.uk",
-    "stuartbrown585@yahoo.co.uk"
-]
 
 def send_alert(subject, body):
 
